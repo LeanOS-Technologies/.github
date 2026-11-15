@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/LeanOS-Technologies/.github/main/profile/assets/cover-mobile.svg">
-    <img src="https://raw.githubusercontent.com/LeanOS-Technologies/.github/main/profile/assets/cover.svg" width="960" alt="LeanOS — operate with AI.">
-  </picture>
-</p>
-
 <h1 align="center">Operating and engineering with AI.</h1>
 
 <p align="center">
