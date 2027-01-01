@@ -43,7 +43,7 @@ Your workers save what they learn and decide in files, so you explain your busin
 | [**Content Atlas**](https://github.com/LeanOS-Technologies/content-atlas) | Suggests what to make for the people you want to reach, in which format and where to publish it. | Claude Code or Codex |
 | [**Hoover**](https://github.com/LeanOS-Technologies/hoover) | Sorts your files, emails, chats and LinkedIn messages into one folder that you can search. | Claude or ChatGPT |
 
-All three are free for personal use and inside your own business. Each repository has the full licence.
+All three are free for your own business and client work. Each repository has the full licence.
 
 Want to see how a LeanOS worker is made? [Read the pricing strategist](https://github.com/LeanOS-Technologies/strategy/tree/HEAD/pricing-strategist).
 
