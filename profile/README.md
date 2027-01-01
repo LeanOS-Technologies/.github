@@ -37,11 +37,13 @@ Your workers save what they learn and decide in files, so you explain your busin
 
 ## Start with a free tool
 
-| Tool | What it does | Runs in | Licence |
-| --- | --- | --- | --- |
-| [**Strategy group**](https://github.com/LeanOS-Technologies/strategy) | Asks about your business, then writes up who to sell to, what to offer and what to charge. | Claude Code or Codex | MIT |
-| [**Content Atlas**](https://github.com/LeanOS-Technologies/content-atlas) | Suggests what to make for the people you want to reach, in which format and where to publish it. | Claude Code or Codex | MIT |
-| [**Hoover**](https://github.com/LeanOS-Technologies/hoover) | Sorts your files, emails, chats and LinkedIn messages into one folder that you can search. | Claude or ChatGPT | [Personal use and use inside your own business](https://github.com/LeanOS-Technologies/hoover/blob/HEAD/LICENSE) |
+| Tool | What it does | Runs in |
+| --- | --- | --- |
+| [**Strategy group**](https://github.com/LeanOS-Technologies/strategy) | Asks about your business, then writes up who to sell to, what to offer and what to charge. | Claude Code or Codex |
+| [**Content Atlas**](https://github.com/LeanOS-Technologies/content-atlas) | Suggests what to make for the people you want to reach, in which format and where to publish it. | Claude Code or Codex |
+| [**Hoover**](https://github.com/LeanOS-Technologies/hoover) | Sorts your files, emails, chats and LinkedIn messages into one folder that you can search. | Claude or ChatGPT |
+
+All three are free for personal use and inside your own business. Each repository has the full licence.
 
 Want to see how a LeanOS worker is made? [Read the pricing strategist](https://github.com/LeanOS-Technologies/strategy/tree/HEAD/pricing-strategist).
 
